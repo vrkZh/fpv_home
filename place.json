@@ -1,0 +1,50 @@
+{
+  "name": "Игра от первого лица (FPV)",
+  "placeId": 81527011008817,
+  "universeId": 10780250051,
+  "source": "Studio Edit datamodel, exported for git",
+  "files": {
+    "map/instances.jsonl": "Workspace.Landscape. One JSON object per line. i is the instance index, p is the parent index. Parts use cf (CFrame components), sz, col, mat, tr, an, cc, sh. Models use cf as the pivot.",
+    "map/terrain.txt": "Grass terrain heightmap over x/z -320..320. res=4. Each row is iz 1..160, each cell is 3 hex chars: top voxel index (2 digits) then bottom voxel index (1 digit). Voxel iy has world min Y = -16 + (iy-1)*4. Columns are solid grass with no gaps."
+  },
+  "baseplate": {
+    "c": "Part",
+    "n": "Baseplate",
+    "sz": [2048, 16, 2048],
+    "cf": [0, -8, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+    "col": [0.3569, 0.3569, 0.3569],
+    "mat": "Plastic",
+    "sh": "Block",
+    "an": true,
+    "cc": true
+  },
+  "spawn": {
+    "c": "SpawnLocation",
+    "n": "SpawnLocation",
+    "sz": [12, 1, 12],
+    "cf": [-100, 0.55, -66, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+    "col": [0.6392, 0.6353, 0.6471],
+    "mat": "Plastic",
+    "sh": "Block",
+    "an": true,
+    "cc": true
+  },
+  "lighting": {
+    "clock": 14.5,
+    "brightness": 3,
+    "ambient": [0.2745, 0.2745, 0.2745],
+    "outdoor": [0.2745, 0.2745, 0.2745],
+    "fogStart": 0,
+    "fogEnd": 100000,
+    "fogColor": [0.7529, 0.7529, 0.7529]
+  },
+  "atmosphere": {
+    "density": 0.3,
+    "offset": 0.25,
+    "haze": 0,
+    "glare": 0,
+    "color": [0.7804, 0.7804, 0.7804],
+    "decay": [0.4157, 0.4392, 0.4902]
+  },
+  "sky": true
+}
